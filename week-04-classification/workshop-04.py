@@ -50,14 +50,18 @@ def run_task_2(df, target_names):
         print(f"  {label}: {count} samples ({pct:.1f}%)")
 
     plt.figure(figsize=(6, 4))
-    bars = plt.bar(labels, counts.values, color=["#C0392B", "#2E86C1"], edgecolor="black")
+    bars = plt.bar(
+        labels, counts.values, color=["#C0392B", "#2E86C1"], edgecolor="black"
+    )
     plt.title("Class Distribution - Breast Cancer Dataset")
     plt.xlabel("Diagnosis Class")
     plt.ylabel("Number of Samples")
 
     for bar in bars:
         height = bar.get_height()
-        plt.text(bar.get_x() + bar.get_width() / 2, height + 5, f"{height}", ha="center")
+        plt.text(
+            bar.get_x() + bar.get_width() / 2, height + 5, f"{height}", ha="center"
+        )
 
     plt.tight_layout()
     plt.show()
@@ -273,7 +277,11 @@ def run_exercise_5():
 
     svm_model = models["SVM"]
     ConfusionMatrixDisplay.from_estimator(
-        svm_model, X_test_scaled, y_test, display_labels=wine.target_names, cmap="Purples"
+        svm_model,
+        X_test_scaled,
+        y_test,
+        display_labels=wine.target_names,
+        cmap="Purples",
     )
     plt.title("UCI Wine Dataset - SVM Confusion Matrix")
     plt.tight_layout()
