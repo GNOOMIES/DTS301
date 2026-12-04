@@ -6,13 +6,13 @@ Welcome to the **Week 02: Search Algorithms** university coursework workshop fol
 
 Graph search algorithms are core building blocks for navigation, puzzle-solving, game AI, and routing. In this workshop, we implement and analyze both **uninformed (blind) search strategies**—which explore graphs without information about the goal's location—and **informed (heuristic) search strategies**—which leverage domain-specific heuristics to guide the search more efficiently toward the goal.
 
-The provided Python script (`workshop2-algorithms.py`) models various data structures (trees, directed graphs, weighted graphs, and regional maps) and implements foundational pathfinding algorithms from scratch using standard Python libraries.
+The provided Python script (`workshop-02.py`) models various data structures (trees, directed graphs, weighted graphs, and regional maps) and implements foundational pathfinding algorithms from scratch using standard Python libraries.
 
 ---
 
 ## 2. Detailed File and Function Breakdown
 
-The primary code file in this repository is `workshop2-algorithms.py`. Below is an exhaustive breakdown of every data structure, function, task runner, and programming concept utilized within it.
+The primary code file in this repository is `workshop-02.py`. Below is an exhaustive breakdown of every data structure, function, task runner, and programming concept utilized within it.
 
 ### A. Graph Data Structures
 The script defines multiple graph representations using Python dictionaries, mapping node keys to lists of neighboring nodes (or tuples of neighboring nodes and edge weights):
@@ -94,5 +94,5 @@ Ensure you have **Python 3.6 or higher** installed on your system. No external p
    ```
 3. Execute the script using Python:
    ```bash
-   python workshop2-algorithms.py
+   python workshop-02.py
    ```

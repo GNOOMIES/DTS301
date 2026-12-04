@@ -1,9 +1,0 @@
-{
-    "name": "DTS301 AI Environment",
-    "image": "mcr.microsoft.com/devcontainers/python:3.12",
-    "customizations": {
-        "vscode": {
-            "extensions": ["ms-python.python", "ms-python.black-formatter"]
-        }
-    }
-}
